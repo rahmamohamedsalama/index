@@ -1,0 +1,132 @@
+body{padding: 0;
+margin: 0;}
+
+#h2{font-family: Arial;
+text-align: left;
+padding: 9px;
+margin: 9px;
+color: rgb(37, 37, 122);
+font-size: 28px;
+font-weight: 600;
+text-transform: uppercase;
+width: 50px;
+}
+
+#list{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px
+    ;font-family: Arial, sans-serif;
+margin: 20px;
+padding: 15px;font-size: 20px;
+}
+ul{list-style-type: none;
+    padding: 0;}
+.link{text-decoration: none;
+color: rgb(35, 35, 112);
+font-weight: bold;
+margin-right: auto;
+transition: 0.3s;
+}
+.link:link{color:rgba(35, 35, 112, 0.9);}
+ .link:visited{color:rgba(150, 62, 172, 0.9);}
+ .link:hover{color:rgb(255, 255, 255); 
+    text-decoration: underline;
+    background-color: royalblue;}
+ .link:active{color:rgba(202, 79, 60, 0.9);}
+
+ nav div{display: flex;
+align-items: center
+;justify-content: space-between;
+width: 90%;}
+nav{display: flex;
+justify-content: center;
+align-items: center;}
+.discover{
+  background-image:url(travil.jpg);
+  background-size: cover;
+  background-position: center; 
+  height: 550px;
+  width: 90%;
+  text-align: center;
+  border-radius: 10px;
+  margin: 0 auto; 
+}
+#S3{font-family: Arial, sans-serif;
+font-size: 40px;
+font-weight: 500;
+color:white;
+padding: 200px 0 0 0;}
+
+.Book{background-color:rgb(35, 35, 112);
+color:white;
+font-size: 20px;
+font-weight: bold;
+padding: 10px 20px;
+border-radius: 5px;
+text-decoration: none;
+transition: background-color 0.3s;
+}
+#s2{font-family: Arial, sans-serif;
+font-size: 30px;
+font-weight: 600;
+text-transform: uppercase;
+color:rgb(35, 35, 112);
+text-align: center;
+}
+.cards {
+  display: flex;
+  justify-content: space-between; 
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 15px;              
+  margin: 20px 0;;
+}
+
+.card {
+  background-color: #f0f1e6;
+  border-radius: 10px;
+  box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 30%;
+  height: fit-content;
+ font-size: 16px;
+  font-weight: 500;
+  color: rgb(37, 37, 122);
+  margin: 5px 0 0 0;}          
+
+.card img {
+  width: 100%;
+  height: 400px;           
+  object-fit: cover;        
+  border-radius: 8px;
+  display: block;           
+  margin-bottom: 8px;      
+}
+
+  .title{font-size:30px;
+text-align: left;
+font-weight: 600;
+margin-left: 10px;}
+
+.text{font-size:20px;
+text-align: left;
+margin-left: 10px;
+font-weight: 500;
+}
+.section{width: 90%;}
+#ss{display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer{background-color: rgb(35, 35, 112);
+color: white;
+text-align: center;
+padding: 15px;
+font-family: Arial, sans-serif;
+font-size: 18px;
+margin-top: 20px;
+}
+
+
+ 
